@@ -1,0 +1,15 @@
+# бинарные файлы
+*.o
+a.out
+
+# исполняемые файлы без расширения
+din_phil_fixed
+din_phil_atomic
+unix_echo_server
+unix_echo_client
+inet_echo_server
+inet_echo_client
+
+# временные файлы
+*.swp
+*.tmp 
